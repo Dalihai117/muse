@@ -1,0 +1,13 @@
+name = "muse"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+
+# D1 绑定写在配置里，Git 自动部署时不会被冲掉。
+[[d1_databases]]
+binding = "DB"
+database_name = "muse-invite-pool"
+database_id = "acaa7eef-9ef5-4ac7-b6ec-60c7dd23777a"

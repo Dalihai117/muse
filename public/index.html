@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muse 邀请码共享池 · 黑猫码池</title>
+<meta name="description" content="免费领取 Muse 邀请码，有多的也留一个给下一位。无需登录，一点复制，试完回报能不能用。">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐈‍⬛</text></svg>">
+</head>
+<body>
+<nav class="topnav">
+  <div class="nav-inner">
+    <a class="brand" href="#"><span class="brand-mark">🐈‍⬛</span><span class="brand-name">SMELLY CAT</span><span class="brand-badge" data-i18n="badge"></span></a>
+    <div class="nav-links">
+      <a href="#claim-card" data-i18n="navClaim"></a>
+      <a href="#how" data-i18n="navHow"></a>
+      <a href="#submit-card" data-i18n="navShare"></a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="lang-switch" aria-label="Language">
+      <button data-lang="zh-CN">简体</button>
+      <button data-lang="zh-TW">繁體</button>
+      <button data-lang="en">English</button>
+      <button data-lang="ja">日本語</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero compact">
+  <p class="kicker">SMELLY CAT · MUSE INVITE POOL</p>
+  <h1 data-i18n="title"></h1>
+  <p class="lede" data-i18n="lede"></p>
+  <div class="hero-stats">
+    <span><strong id="stat-available">—</strong> <span data-i18n="statAvailable"></span></span>
+    <span><strong id="stat-successes">—</strong> <span data-i18n="statSuccesses"></span></span>
+    <span><strong data-i18n="statFree"></strong> · <span data-i18n="statNoLogin"></span></span>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="pool-grid">
+      <div class="card action-card" id="claim-card">
+        <h3 data-i18n="claimTitle"></h3>
+        <p data-i18n="claimDesc"></p>
+        <button id="claim-btn" class="primary big" data-i18n="claimBtn"></button>
+        <div id="claim-result" hidden>
+          <div class="code-box"><span id="claimed-code"></span><button id="copy-btn" data-i18n="copy"></button></div>
+          <p class="hint" id="claim-hint"></p>
+          <p data-i18n="feedbackAsk"></p>
+          <div class="feedback-row">
+            <button id="fb-success" class="good" data-i18n="fbSuccess"></button>
+            <button id="fb-invalid" class="bad" data-i18n="fbInvalid"></button>
+          </div>
+        </div>
+        <p class="msg" id="claim-msg" role="status"></p>
+      </div>
+
+      <div class="card action-card submit-card" id="submit-card">
+        <h3 data-i18n="submitTitle"></h3>
+        <p data-i18n="submitDesc"></p>
+        <form id="submit-form">
+          <input id="submit-input" type="text" autocomplete="off" maxlength="300">
+          <input id="submit-honeypot" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="honeypot">
+          <button type="submit" class="primary big" data-i18n="submitBtn"></button>
+        </form>
+        <p class="msg" id="submit-msg" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="section">
+    <p class="kicker">HOW IT WORKS</p>
+    <h2 class="section-title" data-i18n="howTitle"></h2>
+    <div class="steps-grid">
+      <div class="card step-card"><span class="step-num">01</span><strong data-i18n="step1Title"></strong><p data-i18n="step1Desc"></p></div>
+      <div class="card step-card"><span class="step-num">02</span><strong data-i18n="step2Title"></strong><p data-i18n="step2Desc"></p></div>
+      <div class="card step-card"><span class="step-num">03</span><strong data-i18n="step3Title"></strong><p data-i18n="step3Desc"></p></div>
+    </div>
+    <p class="hint" data-i18n="howHint"></p>
+  </section>
+
+  <section class="section faq" id="faq">
+    <p class="kicker">FAQ</p>
+    <h2 class="section-title" data-i18n="faqTitle"></h2>
+    <details><summary data-i18n="faq1Q"></summary><p data-i18n="faq1A"></p></details>
+    <details><summary data-i18n="faq2Q"></summary><p data-i18n="faq2A"></p></details>
+    <details><summary data-i18n="faq3Q"></summary><p data-i18n="faq3A"></p></details>
+    <details><summary data-i18n="faq4Q"></summary><p data-i18n="faq4A"></p></details>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span class="brand-name">SMELLY CAT</span>
+    <p data-i18n="footer"></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
